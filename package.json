@@ -1,0 +1,22 @@
+{
+  "name": "veledators",
+  "version": "1.0.0",
+  "description": "Validador agnóstico de CPF e CNPJ para Node, Browser, Angular e React",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "scripts": {
+    "test": "jest",
+    "build": "rollup -c",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["cpf", "cnpj", "validator", "validation", "javascript"],
+  "author": "Seu Nome <email@exemplo.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "rollup": "^4.12.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-commonjs": "^25.0.8"
+  },
+  "type": "module"
+}
